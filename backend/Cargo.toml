@@ -2,7 +2,7 @@
 name = "dev_adi_plugininstaller"
 description = "Browse, install, update, and manage Minecraft plugins from Modrinth, CurseForge, Hangar, SpigotMC, and direct HTTPS URLs."
 authors = ["adi"]
-version = "1.2.4"
+version = "1.2.5"
 edition = { workspace = true }
 
 [dependencies]
