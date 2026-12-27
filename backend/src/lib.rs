@@ -20,6 +20,15 @@ use shared::{
 };
 use std::{str::FromStr, sync::Arc};
 
+const RELEASE_URL: &str =
+    "https://api.github.com/repos/Aditya-bit26/Plugin-Installer-Extension-Calagopus-/releases/latest";
+
+#[derive(serde::Deserialize, serde::Serialize)]
+struct LatestRelease {
+    tag_name: String,
+    body: Option<String>,
+}
+
 #[derive(Default)]
 pub struct ExtensionStruct;
 
@@ -27,6 +36,44 @@ pub struct ExtensionStruct;
 impl Extension for ExtensionStruct {
     async fn initialize(&mut self, _state: State) {
         tracing::info!("dev.adi.plugininstaller extension initialized");
+    }
+
+    async fn check_for_updates(
+        &self,
+        state: State,
+        current_version: &semver::Version,
+    ) -> Result<Option<shared::extensions::ExtensionUpdateInfo>, anyhow::Error> {
+        let release: LatestRelease = state
+            .cache
+            .cached("dev.adi.plugininstaller::latest-release", 60 * 60, || async {
+                state
+                    .client
+                    .get(RELEASE_URL)
+                    .send()
+                    .await?
+                    .error_for_status()?
+                    .json::<LatestRelease>()
+                    .await
+            })
+            .await?;
+
+        let latest = semver::Version::parse(release.tag_name.trim_start_matches('v'))?;
+        if latest <= *current_version {
+            return Ok(None);
+        }
+
+        let changes: Vec<compact_str::CompactString> = release
+            .body
+            .unwrap_or_default()
+            .lines()
+            .filter(|l| !l.trim().is_empty())
+            .map(compact_str::CompactString::from)
+            .collect();
+
+        Ok(Some(shared::extensions::ExtensionUpdateInfo {
+            version: latest,
+            changes,
+        }))
     }
 
     async fn initialize_router(
