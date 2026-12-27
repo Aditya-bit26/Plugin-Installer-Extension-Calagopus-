@@ -1,0 +1,203 @@
+.adi-pi-card {
+  background: var(--mantine-color-panel-6, var(--mantine-color-default));
+  border-color: var(--mantine-color-line-6, var(--mantine-color-default-border));
+  border-radius: var(--mantine-radius-default, 8px);
+  transition:
+    border-color 140ms ease,
+    background-color 140ms ease;
+}
+
+.adi-pi-card-clickable {
+  cursor: pointer;
+}
+
+.adi-pi-card:hover {
+  border-color: var(--mantine-color-brand-6, var(--mantine-primary-color-filled));
+}
+
+.adi-pi-tag {
+  font-weight: 500;
+  text-transform: none;
+}
+
+/* Fully colored status/action badges (override Luna inline Badge theme styles) */
+.adi-pi-badge-green {
+  background: rgba(34, 197, 94, 0.2) !important;
+  color: #4ade80 !important;
+  border: 1px solid rgba(34, 197, 94, 0.48) !important;
+  font-weight: 600;
+}
+
+.adi-pi-badge-teal {
+  background: rgba(20, 184, 166, 0.2) !important;
+  color: #2dd4bf !important;
+  border: 1px solid rgba(20, 184, 166, 0.48) !important;
+  font-weight: 600;
+}
+
+.adi-pi-badge-orange {
+  background: rgba(249, 115, 22, 0.2) !important;
+  color: #fb923c !important;
+  border: 1px solid rgba(249, 115, 22, 0.5) !important;
+  font-weight: 600;
+}
+
+.adi-pi-badge-red {
+  background: rgba(239, 68, 68, 0.2) !important;
+  color: #f87171 !important;
+  border: 1px solid rgba(239, 68, 68, 0.5) !important;
+  font-weight: 600;
+}
+
+.adi-pi-badge-blue {
+  background: rgba(59, 130, 246, 0.2) !important;
+  color: #60a5fa !important;
+  border: 1px solid rgba(59, 130, 246, 0.48) !important;
+  font-weight: 600;
+}
+
+.adi-pi-badge-yellow {
+  background: rgba(234, 179, 8, 0.2) !important;
+  color: #facc15 !important;
+  border: 1px solid rgba(234, 179, 8, 0.48) !important;
+  font-weight: 600;
+}
+
+.adi-pi-badge-gray {
+  background: var(--mantine-color-raised-6, var(--mantine-color-default-hover)) !important;
+  color: var(--mantine-color-mute-6, var(--mantine-color-dimmed)) !important;
+  border: 1px solid var(--mantine-color-line-6, var(--mantine-color-default-border)) !important;
+  font-weight: 500;
+}
+
+/* Neutral buttons (Versions, Config, Pin, Filters, Cancel) */
+.adi-pi-btn-neutral {
+  background: var(--mantine-color-raised-6, var(--mantine-color-default-hover)) !important;
+  border: 1px solid var(--mantine-color-line-6, var(--mantine-color-default-border)) !important;
+  color: var(--mantine-color-ink-6, var(--mantine-color-text)) !important;
+}
+
+.adi-pi-btn-neutral:hover {
+  border-color: var(--mantine-color-brand-6, var(--mantine-primary-color-filled)) !important;
+  background: var(--mantine-color-panel-6, var(--mantine-color-default)) !important;
+}
+
+.adi-pi-btn-neutral-active {
+  background: rgba(99, 102, 241, 0.18) !important;
+  border: 1px solid var(--mantine-color-brand-6, var(--mantine-primary-color-filled)) !important;
+  color: var(--mantine-color-ink-6, var(--mantine-color-text)) !important;
+}
+
+/* Semantic action buttons (override Luna variantColorResolver) */
+.adi-pi-btn-disable {
+  background: rgba(249, 115, 22, 0.18) !important;
+  border: 1px solid rgba(249, 115, 22, 0.5) !important;
+  color: #fb923c !important;
+}
+
+.adi-pi-btn-disable:hover {
+  background: rgba(249, 115, 22, 0.3) !important;
+  border-color: #fb923c !important;
+  color: #fdba74 !important;
+}
+
+.adi-pi-btn-enable {
+  background: rgba(34, 197, 94, 0.18) !important;
+  border: 1px solid rgba(34, 197, 94, 0.5) !important;
+  color: #4ade80 !important;
+}
+
+.adi-pi-btn-enable:hover {
+  background: rgba(34, 197, 94, 0.3) !important;
+  border-color: #4ade80 !important;
+  color: #86efac !important;
+}
+
+.adi-pi-btn-delete {
+  background: rgba(239, 68, 68, 0.18) !important;
+  border: 1px solid rgba(239, 68, 68, 0.5) !important;
+  color: #f87171 !important;
+}
+
+.adi-pi-btn-delete:hover {
+  background: rgba(239, 68, 68, 0.3) !important;
+  border-color: #f87171 !important;
+  color: #fca5a5 !important;
+}
+
+.adi-pi-btn-update {
+  background: rgba(20, 184, 166, 0.2) !important;
+  border: 1px solid rgba(20, 184, 166, 0.5) !important;
+  color: #2dd4bf !important;
+}
+
+.adi-pi-btn-update:hover {
+  background: rgba(20, 184, 166, 0.32) !important;
+  border-color: #2dd4bf !important;
+  color: #5eead4 !important;
+}
+
+.adi-pi-btn-blue {
+  background: rgba(59, 130, 246, 0.18) !important;
+  border: 1px solid rgba(59, 130, 246, 0.5) !important;
+  color: #60a5fa !important;
+}
+
+.adi-pi-btn-blue:hover {
+  background: rgba(59, 130, 246, 0.3) !important;
+  border-color: #60a5fa !important;
+  color: #93c5fd !important;
+}
+
+.adi-pi-markdown {
+  line-height: 1.6;
+  font-size: 0.92rem;
+  word-break: break-word;
+  color: var(--mantine-color-ink-6, var(--mantine-color-text));
+}
+
+.adi-pi-markdown h1,
+.adi-pi-markdown h2,
+.adi-pi-markdown h3 {
+  margin-top: 1.1em;
+  margin-bottom: 0.4em;
+  font-weight: 600;
+}
+
+.adi-pi-markdown img {
+  max-width: 100%;
+  border-radius: 6px;
+}
+
+.adi-pi-markdown pre,
+.adi-pi-markdown code {
+  background: var(--mantine-color-raised-6, var(--mantine-color-default-hover));
+  border: 1px solid var(--mantine-color-line-6, var(--mantine-color-default-border));
+  border-radius: 4px;
+  padding: 0.1em 0.35em;
+  font-size: 0.85em;
+}
+
+.adi-pi-markdown pre {
+  padding: 0.75em;
+  overflow-x: auto;
+}
+
+.adi-pi-markdown table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 0.75em 0;
+}
+
+.adi-pi-markdown th,
+.adi-pi-markdown td {
+  border: 1px solid var(--mantine-color-line-6, var(--mantine-color-default-border));
+  padding: 0.35em 0.6em;
+}
+
+.adi-pi-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}

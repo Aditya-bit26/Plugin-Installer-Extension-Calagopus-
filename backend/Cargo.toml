@@ -1,0 +1,39 @@
+[package]
+name = "dev_adi_plugininstaller"
+description = "Browse, install, update, and manage Minecraft plugins from Modrinth, CurseForge, Hangar, SpigotMC, and direct HTTPS URLs."
+authors = ["adi"]
+version = "1.2.4"
+edition = { workspace = true }
+
+[dependencies]
+shared = { workspace = true }
+wings-api = { workspace = true }
+async-trait = { workspace = true }
+tracing = { workspace = true }
+anyhow = { workspace = true }
+axum = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+serde-saphyr = { workspace = true }
+base64 = { workspace = true }
+utoipa = { workspace = true }
+utoipa-axum = { workspace = true }
+garde = { workspace = true }
+sqlx = { workspace = true }
+reqwest = { workspace = true }
+chrono = { workspace = true }
+uuid = { workspace = true }
+indexmap = { workspace = true }
+regex = { workspace = true }
+urlencoding = { workspace = true }
+sha2 = { workspace = true }
+sha1 = "0.11.0"
+hex = { workspace = true }
+zip = { version = "9.0.0", default-features = false, features = ["deflate"] }
+compact_str = { workspace = true }
+croner = { workspace = true }
+futures-util = { workspace = true }
+semver = { workspace = true }
+tokio = { workspace = true }
+tokio-util = { workspace = true }
+parking_lot = { workspace = true }

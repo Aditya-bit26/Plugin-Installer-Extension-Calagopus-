@@ -1,0 +1,4 @@
+{
+  "extends": "../../../../frontend/extensions/tsconfig.json",
+  "include": ["src"]
+}
